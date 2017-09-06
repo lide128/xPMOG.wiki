@@ -3,7 +3,6 @@ A proof of concept in Java to test out ideas
 
 ## Code Organization
 * Main 
-  - Loops continuously
 * Player
 * Envrionment
   - GenerateMap
