@@ -26,3 +26,12 @@
    - get delivery machines ... etc.
    - greater complexity added as you progress
 
+
+## Organization of Prototype
+* Main 
+  - Loops continuously
+* Player
+* Envrionment
+  - Generate map
+* System
+
