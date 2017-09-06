@@ -1,4 +1,4 @@
-### Prototype
+# Prototype
 A proof of concept in Java to test out ideas
 
 ## Code Organization
@@ -14,19 +14,19 @@ A proof of concept in Java to test out ideas
 
 ## Game Mechanics
 
-# The Game Map
+### The Game Map
 * The basic component of the map is the GameSquare
 * The playable area is a 10 by 15 region of GameSquares
 
-# GameSquare
+### GameSquare
 * A square element of playable space that can be occupied with 0..n GameElements or GameObjects
 
-# GameElement
+### GameElement
 * Are the raw elements to be mined
 * Any other type of resource that can be mined in the GameSquare or found on it
 * Are also map features such as; boulders, water, foliage, the dirt, regolith or soil
 
-# GameObject
+### GameObject
 * Usually interactive
 * Including the player and other players
 * Machines, mining machines, transportation
