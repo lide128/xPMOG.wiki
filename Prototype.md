@@ -16,6 +16,9 @@ A proof of concept in Java to test out ideas
 ### The Game Map
 * The basic component of the map is the GameSquare
 * The playable area is a 10 by 15 region of GameSquares
+   #### Coordinate System
+   * Origin (0, 0) is in the lower right hand corner
+   * x is the horizontal axis, and y is the vertical axis
 
 ### GameSquare
 * A square element of playable space that can be occupied with 0..n GameElements or GameObjects
