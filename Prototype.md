@@ -23,6 +23,10 @@ A proof of concept in Java to test out ideas
 
 ### GameSquare
 * A square element of playable space that can be occupied with 0..n GameElements or GameObjects
+   #### Attributes:
+   * List<Object> contents  - a list of what is currently on the GameSquare  
+   * Point coordinates      - the coordinates in the GameMap of the GameSquare
+   * boolean playerOccupied - whether or not there is a player on the GameSquare
 
 ### GameElement
 * Are the raw elements to be mined
