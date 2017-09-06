@@ -2,6 +2,7 @@
 
 ## Directory
 [Prototype](https://github.com/lide128/xPMOG/wiki/Prototype/)
+[Considerations](https://github.com/lide128/xPMOG/wiki/Considerations)
 
 ## The Concept
 * To utilize the office television monitors for a team building collaborative persistent multiplayer game.
