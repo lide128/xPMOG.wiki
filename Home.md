@@ -1,5 +1,8 @@
 # Xpanxion Persistent Multiplayer Office Game
 
+## Directory
+[Prototype](https://github.com/lide128/xPMOG/wiki/Prototype/)
+
 ## The Concept
 * To utilize the office television monitors for a team building collaborative persistent multiplayer game.
 * Game will encourage teamwork, and getting to know other people in the office.
@@ -38,6 +41,6 @@
   - GameElement
 * System
 
-[Prototype](https://github.com/lide128/xPMOG/wiki/Prototype/)
+
 
 
