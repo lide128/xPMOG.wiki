@@ -29,9 +29,9 @@ A proof of concept in Java to test out ideas
 * Any other type of resource that can be mined in the GameSquare or found on it
 * Are also map features such as; boulders, water, foliage, the dirt, regolith or soil
    #### Attributes:
-   * 1. String name     - the name of the element
-   * 2. int difficulty  - how difficult the element is to mine or to breakdown/move scale of 1..5
-   * 3. int value       - how much it is worth to the player scale of 1..5
+   * String name     - the name of the element
+   * int difficulty  - how difficult the element is to mine or to breakdown/move scale of 1..5
+   * int value       - how much it is worth to the player scale of 1..5
 
 ### GameObject
 * Usually interactive
