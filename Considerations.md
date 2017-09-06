@@ -1,4 +1,4 @@
-# Considerations
+
 Various notes and thoughts
 
 * Depth of resources
