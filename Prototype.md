@@ -37,6 +37,7 @@ A proof of concept in Java to test out ideas
    * String name     - the name of the element
    * int difficulty  - how difficult the element is to mine or to breakdown/move scale of 1..5
    * int value       - how much it is worth to the player scale of 1..5
+   * int rarity      - how common it occurs in the map scale of 1..5
 
 [List of GameElements](https://github.com/lide128/xPMOG/wiki/List-of-Game-Elements)
 
