@@ -22,7 +22,9 @@ A proof of concept in Java to test out ideas
    * x is the horizontal axis, and y is the vertical axis
 
 ### GameSquare
-* A square element of playable space that can be occupied with 0..n GameElements or GameObjects
+* A square element of playable space that can be occupied with 0..n GameObjects
+* Only one player can occupy a GameSquare at a time.
+* Only one player can claim a GameSquare at a time.
    #### Attributes:
    * List<GameElement> elements  - a list of what GameElements are currently on the GameSquare  
    * List<GameObject> objects    - a list of what GameObjects are currently on the GameSquare
@@ -52,6 +54,7 @@ A proof of concept in Java to test out ideas
 * Found components, programming additions
 * Items
    #### Attributes:
+   * TBD
 
 
 [List of GameElements](https://github.com/lide128/xPMOG/wiki/List-of-Game-Elements)
