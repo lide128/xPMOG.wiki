@@ -30,6 +30,7 @@
   - AI opponents?
   - Exclusion of certain items
   - Changing the match goal:
+
          * Earn the most money in the time frame
          * Accumulate the most resources
          * Claim the most land
