@@ -8,9 +8,9 @@ A proof of concept in Java to test out ideas
   - GenerateMap
   - GameMap
   - GameSquare
-  - GameElement
 * System
   - GameObject
+  - GameElement
 
 ## Game Mechanics
 
@@ -29,21 +29,30 @@ A proof of concept in Java to test out ideas
    * Point coordinates        - the coordinates in the GameMap of the GameSquare
    * boolean playerOccupied   - whether or not there is a player on the GameSquare
 
+### GameObject
+* A class representing all possible in game objects except for the player
+   #### Attributes:
+   * String name        - the name of the element
+   * String description - a description of the object that will be displayed in game
+   * int value          - how much the object is worth in the game currency
+
 ### GameElement
+* Subclass of GameObject
 * Are the raw elements to be mined
 * Any other type of resource that can be mined in the GameSquare or found on it
 * Are also map features such as; boulders, water, foliage, the dirt, regolith or soil
    #### Attributes:
-   * String name     - the name of the element
    * int difficulty  - how difficult the element is to mine or to breakdown/move scale of 1..5
-   * int value       - how much it is worth to the player scale of 1..5
    * int rarity      - how common it occurs in the map scale of 1..5
 
-[List of GameElements](https://github.com/lide128/xPMOG/wiki/List-of-Game-Elements)
-
-### GameObject
+### GameItem
+* Subclass of GameObject
 * Usually interactive
-* Including the player and other players
 * Machines, mining machines, transportation
 * Found components, programming additions
 * Items
+   #### Attributes:
+
+
+[List of GameElements](https://github.com/lide128/xPMOG/wiki/List-of-Game-Elements)
+
