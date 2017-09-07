@@ -29,11 +29,7 @@
   - Team play
   - AI opponents?
   - Exclusion of certain items
-  - Changing the match goal:
-
-         * Earn the most money in the time frame
-         * Accumulate the most resources
-         * Claim the most land
+  - Changing the match goal; earn the most money in the time frame, accumulate the most resources, claim the most land.
 * Players claim land, which they can then mine later, claims are bought, players start with a certain number of them, they can be traded between players.
 * Trading between players and teams is possible, includes resources, items, code nuggets, land claims.
 
