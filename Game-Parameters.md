@@ -4,11 +4,14 @@
 * AI opponents?
 * Player characters are robots.
 
+## Story (Such as it is)
+* Robots from competing companies are sent down to mine an asteroid/moon/planet
+
 ## Game Play
 * Players start on a finite randomly generated map containing resources to accumulate.
 * Individual players or teams start in a random location in separate parts of the map.
 * The game map scales to accommodate the number of players.
-* Players mine to earn currency, which can be used to buy additional items/equipment.
+* Players clear away sections of the map, mining it to find resources, which are worth currency, and useful in their own right which can be used to buy additional items/equipment.
 * Manual control of the robot character is default, and one could manually accomplish the mining but it is purposely tedious and time consuming.
 * The player is encouraged to program their robot to accomplish the task.
 * These tasks continue while you are away from the game.
@@ -29,15 +32,14 @@
   - Team play
   - AI opponents?
   - Exclusion of certain items
-  - Changing the match goal; earn the most money in the time frame, accumulate the most resources, claim the most land.
-* Players claim land, which they can then mine later, claims are bought, players start with a certain number of them, they can be traded between players.
-* Trading between players and teams is possible, includes resources, items, code nuggets, land claims.
+  - Changing the match goal; earn the most money in the time frame, accumulate the most resources, claim the most land by excavation.
+* Players claim land for their team when they excavate it, the cleared away land can be searched later for items and resources as well.
+* Trading between players and teams is possible, includes resources, items, code nuggets.
 
 ## Game Map
 * Made of GameSquares
 * GameSquares contain GameObjects, which can be GameElements or GameItems
 * Only one players can occupy a square at a time
-* Only one players can claim a square at a time
 * A square can have multiple objects
 * GameElements, such as iron, are individual packets or a unit of a resource. So a square can have multiple element units and of different types.
 
