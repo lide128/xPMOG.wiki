@@ -7,7 +7,7 @@ A proof of concept in Java to test out ideas
 * Envrionment
   - GenerateMap
   - GameMap
-  - GameSquare
+  - Tile
 * System
   - GameConstants
   - GameObject
@@ -16,21 +16,24 @@ A proof of concept in Java to test out ideas
 ## Game Mechanics
 
 ### The Game Map
-* The basic component of the map is the GameSquare
-* The playable area is a 10 by 15 region of GameSquares
+* The basic component of the map is the Tile
+* The playable area is a 10 by 15 region of Tile
    #### Coordinate System
    * Origin (0, 0) is in the lower right hand corner
    * x is the horizontal axis, and y is the vertical axis
 
-### GameSquare
+### Tile
 * A square element of playable space that can be occupied with 0..n GameObjects
-* Only one player can occupy a GameSquare at a time.
-* Only one player can claim a GameSquare at a time.
+* Only one player can occupy a Tile at a time.
    #### Attributes:
-   * List<GameElement> elements  - a list of what GameElements are currently on the GameSquare  
-   * List<GameObject> objects    - a list of what GameObjects are currently on the GameSquare
-   * Point coordinates        - the coordinates in the GameMap of the GameSquare
-   * boolean playerOccupied   - whether or not there is a player on the GameSquare
+   * List<GameElement> elements  - a list of what GameElements are currently on the tile  
+   * List<GameObject> objects    - a list of what GameObjects are currently on the tile
+   * Point coordinates        - the coordinates in the GameMap of the tile
+   * boolean playerOccupied   - whether or not there is a player on the tile
+   * boolean excavated        - whether or not the tile has been cleared and can be traversed
+   * boolean obstacle         - whether or not the tile contains a map feature which cannot be cleared or traversed
+   * boolean base             - if there is a team base occupying this tile
+
 
 ### GameObject
 * A class representing all possible in game objects except for the player
@@ -42,8 +45,7 @@ A proof of concept in Java to test out ideas
 ### GameElement
 * Subclass of GameObject
 * Are the raw elements to be mined
-* Any other type of resource that can be mined in the GameSquare or found on it
-* Are also map features such as; boulders, water, foliage, the dirt, regolith or soil
+* Any other type of resource that can be mined in the tile or found on it
    #### Attributes:
    * int difficulty  - how difficult the element is to mine or to breakdown/move scale of 1..5
    * int rarity      - how common it occurs in the map scale of 1..5
