@@ -8,6 +8,7 @@ A proof of concept in Java to test out ideas
   - GenerateMap
   - GameMap
   - Tile
+  - Tile Cover
 * System
   - GameConstants
   - GameObject
