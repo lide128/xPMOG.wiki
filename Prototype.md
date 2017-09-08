@@ -27,14 +27,19 @@ A proof of concept in Java to test out ideas
 * A square element of playable space that can be occupied with 0..n GameObjects
 * Only one player can occupy a Tile at a time.
    #### Attributes:
-   * List<GameElement> elements  - a list of what GameElements are currently on the tile  
    * List<GameObject> objects    - a list of what GameObjects are currently on the tile
-   * Point coordinates        - the coordinates in the GameMap of the tile
-   * boolean playerOccupied   - whether or not there is a player on the tile
-   * boolean excavated        - whether or not the tile has been cleared and can be traversed
-   * boolean obstacle         - whether or not the tile contains a map feature which cannot be cleared or traversed
-   * boolean base             - if there is a team base occupying this tile
+   * Point coordinates           - the coordinates in the GameMap of the tile
+   * boolean playerOccupied      - whether or not there is a player on the tile
+   * boolean excavated           - whether or not the tile has been cleared and can be traversed
+   * boolean obstacle            - whether or not the tile contains a map feature which cannot be cleared or traversed
+   * boolean base                - if there is a team base occupying this tile
 
+### Tile Cover
+* This class represents the rock/ground that is to be cleared away over top of the tile.
+* Tile Covers have their own list of GameObjects that they may contain.
+  #### Attributes:
+  * char symbol                   - a character which represents a tile cover in the map on the Java console
+  * List<GameObject> gameObjects  - a list of what GameObjects are contained in the Tile Cover
 
 ### GameObject
 * A class representing all possible in game objects except for the player
