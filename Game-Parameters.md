@@ -37,8 +37,8 @@
 * Trading between players and teams is possible, includes resources, items, code nuggets.
 
 ## Game Map
-* Made of GameSquares
-* GameSquares contain GameObjects, which can be GameElements or GameItems
+* Made of Tiles
+* Tiles contain GameObjects, which can be GameElements, GameItems
 * Only one players can occupy a square at a time
 * A square can have multiple objects
 * GameElements, such as iron, are individual packets or a unit of a resource. So a square can have multiple element units and of different types.
